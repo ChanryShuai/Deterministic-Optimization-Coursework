@@ -1,7 +1,6 @@
-# Deterministic Optimization (ISYE 6669) Coursework
+# Deterministic Optimizatio
 
-This repository contains homework assignments, optimization models, and code implementations for **ISYE 6669: Deterministic Optimization** at Georgia Tech.
-
+This repository contains assignments, optimization models, and code implementations for **Deterministic Optimization**.
 ## Coursework Index
 
 - **[HW1: Portfolio Optimization & Convex Modeling](./HW1_Portfolio_Optimization_CVXPY)**
