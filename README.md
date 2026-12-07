@@ -1,4 +1,4 @@
-# Deterministic Optimizatio
+# Deterministic Optimization
 
 This repository contains assignments, optimization models, and code implementations for **Deterministic Optimization**.
 ## Coursework Index
